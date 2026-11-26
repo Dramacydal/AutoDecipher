@@ -10,7 +10,7 @@ AutoDecipher deciphers scrolls with one right-click. Hover an undeciphered scrol
 ## Good to know
 
 - With a trade, bank, guild bank, mail, merchant or auction house window open the button is off: right-click moves the scroll as usual.
-- Due to Blizzard limitations, in combat addon works partially: it casts spell on scroll only if the cursor was above the scroll when the combat started; scrolls you point in combat are not deciphered.
+- Due to Blizzard limitations, in combat addon works partially: it casts spell on scroll only if the cursor was above the scroll when the combat started; scrolls you point at in combat are not deciphered.
 
 ## Supported clients
 

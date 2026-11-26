@@ -9,6 +9,7 @@
 .DS_Store
 Thumbs.db
 desktop.ini
+icon.jpg
 
 # Release packaging output
 .release/
