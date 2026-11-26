@@ -1,0 +1,8 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/"   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"   xsi:schemaLocation="http://www.blizzard.com/wow/ui/">
+	<Script file="AutoDecipher-enUS.lua"/>
+	<Script file="AutoDecipher-deDE.lua"/>
+	<Script file="AutoDecipher-zhCN.lua"/>
+	<Script file="AutoDecipher-ruRU.lua"/>
+	<Script file="AutoDecipher-frFR.lua"/>
+	<Script file="AutoDecipher-esES.lua"/>
+</Ui>

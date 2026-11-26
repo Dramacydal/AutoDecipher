@@ -1,0 +1,11 @@
+
+AutoDecipher ChangeLog
+================
+1.0.0 (November 22, 2026)
+----------------------------
+- First release for WoW: Forever.
+- Right-click an undeciphered scroll in your bags: Comprehend Scroll is cast and aimed at
+  that scroll. Works with the default bags and with Bagnon. Left click, drag and the tooltip are not affected.
+- The tooltip of such a scroll gets a green "Use: Decipher the scroll" line (localized).
+- In combat the button stays on the scroll that was under the cursor when the combat started;
+  other scrolls are not deciphered until the combat ends.

@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: AutoDecipher
+## Notes: Right-click a scroll in your bags to cast Comprehend Scroll on it
+## Author: Dramacydal
+## Version: 1.0.0
+
+Locale\Locales.xml
+
+AutoDecipher.lua
