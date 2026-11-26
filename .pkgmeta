@@ -1,4 +1,4 @@
-package-as: Auto Decipher
+package-as: AutoDecipher
 
 manual-changelog:
     filename: Docs/ChangeLog.txt
